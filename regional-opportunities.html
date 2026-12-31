@@ -70,22 +70,24 @@ footer{border-top:1px solid var(--border);padding:25px 0;color:var(--muted)}
 <div class="eyebrow">IneedaGig · Performer opportunity directory</div>
 <h1>Opportunities <span>Beyond the Swamp</span></h1>
 
-<p class="lead">Festival applications, auditions and venue inquiries around the world. Find the opening that fits your act, then go directly to the organizer's original listing.</p>
+<p class="lead">Festival applications, auditions, venue inquiries and music competitions around the world. Find the opening that fits your act, then go directly to the organizer's original listing.</p>
 <div class="actions"><a class="btn alt" href="musicians.html#opportunities">See venue-posted gigs</a></div>
-<div class="notice"><strong>Two types of leads — not confirmed bookings</strong>
-<p><b>Festival applications</b> are for identified events or audition calls, sometimes with firm deadlines or fees. <b>Venue inquiry routes</b> accept artist proposals on a rolling basis; they do <em>not</em> guarantee an empty calendar slot. Contact organizers only through the submission instructions linked below. This directory does not accept applications or bookings on their behalf.</p>
+<div class="notice"><strong>Booking and competition leads — not confirmed bookings</strong>
+<p><b>Festival applications</b> are for identified events or audition calls, sometimes with firm deadlines or fees. <b>Venue inquiry routes</b> accept artist proposals on a rolling basis; they do <em>not</em> guarantee an empty calendar slot. Contact organizers only through the submission instructions linked below. This directory does not accept applications or bookings on their behalf.</p><p><b>Free competitions</b> have no published entry fee; travel and other personal expenses may still apply. <b>Paid competitions</b> include upfront fees and competitions that charge successful applicants to advance. Check eligibility, deadlines and rights terms with the organizer before entering.</p>
 </div>
 <nav class="stats" aria-label="Jump to opportunity lists">
 <a class="stat stat-link" href="#all-opportunities" data-filter=""><b id="totalCount">—</b><small>All opportunities</small></a>
 <a class="stat stat-link" href="#venues" data-filter="venue"><b id="venueCount">—</b><small>Venue inquiries</small></a>
 <a class="stat stat-link" href="#festivals" data-filter="festival"><b id="festivalCount">—</b><small>Events &amp; auditions</small></a>
+<a class="stat stat-link" href="#free-competitions" data-filter="competition_free"><b id="freeCount">—</b><small>Free competitions</small></a>
+<a class="stat stat-link" href="#paid-competitions" data-filter="competition_paid"><b id="paidCount">—</b><small>Paid competitions</small></a>
 </nav>
 <div class="filters">
 <label for="search">Find opportunities</label>
-<input id="search" type="search" maxlength="120" placeholder="Search venue, state, genre, equipment, or deadline" aria-label="Search opportunities">
+<input id="search" type="search" maxlength="120" placeholder="Search organizer, country, genre, fee, or deadline" aria-label="Search opportunities">
 <label for="category">Show</label>
 <select id="category" aria-label="Filter opportunity type">
-<option value="">Both categories</option><option value="festival">Festival &amp; audition calls</option><option value="venue">Venue booking inquiries</option>
+<option value="">All categories</option><option value="competition_free">Free competitions</option><option value="competition_paid">Paid competitions</option><option value="festival">Festival &amp; audition calls</option><option value="venue">Venue booking inquiries</option>
 </select>
 </div>
 <p class="update-note">These entries are independent, factual summaries of organizer announcements. They are checked as part of the morning workflow. Last source check for each entry appears in the table; expired deadlines and stale confirmations are hidden. <span id="checked"></span></p>
@@ -101,6 +103,16 @@ footer{border-top:1px solid var(--border);padding:25px 0;color:var(--muted)}
 <div class="table-shell"><table><thead><tr><th scope="col">Venue / organizer</th><th scope="col">Location</th><th scope="col">What they're looking for</th><th scope="col">Timing</th><th scope="col">Booking link</th></tr></thead><tbody id="venueRows"></tbody></table></div>
 <p id="venueEmpty" class="empty" hidden>No matching current venue inquiry routes.</p>
 </section>
+<section id="free-competitions" class="section" aria-labelledby="freeTitle">
+<div class="section-head"><div><div class="eyebrow">Music competitions · Worldwide</div><h2 id="freeTitle">Free-entry competitions</h2><p>No published entry fee. Upcoming application windows are clearly marked; travel costs may still apply.</p></div><span id="freePill" class="pill">— results</span></div>
+<div class="table-shell"><table><thead><tr><th scope="col">Competition / organizer</th><th scope="col">Location</th><th scope="col">Eligibility / entry fee</th><th scope="col">Dates / deadline</th><th scope="col">Official rules</th></tr></thead><tbody id="freeRows"></tbody></table></div>
+<p id="freeEmpty" class="empty" hidden>No matching current competitions.</p>
+</section>
+<section id="paid-competitions" class="section" aria-labelledby="paidTitle">
+<div class="section-head"><div><div class="eyebrow">Music competitions · Worldwide</div><h2 id="paidTitle">Paid-entry competitions</h2><p>Fees are shown in the organizer’s published currency. Free preliminary rounds with paid finals are included here, not in the free list.</p></div><span id="paidPill" class="pill">— results</span></div>
+<div class="table-shell"><table><thead><tr><th scope="col">Competition / organizer</th><th scope="col">Location</th><th scope="col">Eligibility / entry fee</th><th scope="col">Dates / deadline</th><th scope="col">Official rules</th></tr></thead><tbody id="paidRows"></tbody></table></div>
+<p id="paidEmpty" class="empty" hidden>No matching current competitions.</p>
+</section>
 </main>
 <footer><div class="wrap">© 2026 IneedaGig™ · Intentional Noise Connect · <a href="./">Booking home</a> · <a href="https://intentionalnoise.info/privacy.html">Privacy</a></div></footer>
 <script>
@@ -113,11 +125,12 @@ function today(){return new Intl.DateTimeFormat('sv-SE',{timeZone:'America/India
 function isoDate(v){return typeof v==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(v)&&!Number.isNaN(Date.parse(v+'T12:00:00Z'));}
 function safeUrl(v){try{const u=new URL(v);return u.protocol==='https:'?u.href:null;}catch{return null;}}
 function visible(r){
- if(!r||r.approval_status!=='approved'||r.approved_by_owner!==true||!['festival','venue'].includes(r.category))return false;
+ if(!r||r.approval_status!=='approved'||r.approved_by_owner!==true||!['festival','venue','competition_free','competition_paid'].includes(r.category))return false;
  if(![r.organizer,r.location,r.summary,r.source_url,r.verified_on].every(v=>typeof v==='string'&&v.trim()))return false;
  if(!safeUrl(r.source_url)||!isoDate(r.verified_on))return false;
  const t=today(),age=(Date.parse(t+'T12:00:00Z')-Date.parse(r.verified_on+'T12:00:00Z'))/86400000;
  if(r.verified_on>t||age>maxAgeDays)return false;
+ if(r.category.startsWith('competition_')&&(!isoDate(r.application_deadline)||typeof r.entry_fee!=='string'||!r.entry_fee.trim()))return false;
  if(r.application_deadline&&(!isoDate(r.application_deadline)||r.application_deadline<t))return false;
  if(r.event_date&&(!isoDate(r.event_date)||r.event_date<t))return false;
  if(r.expires_on&&(!isoDate(r.expires_on)||r.expires_on<t))return false;
@@ -127,28 +140,28 @@ function elem(tag,text,cls){const el=document.createElement(tag);if(text!==undef
 function dateText(s){return s?new Date(s+'T12:00:00').toLocaleDateString(undefined,{month:'short',day:'numeric',year:'numeric'}):'';}
 function createRow(r){
  const tr=document.createElement('tr');
- const name=elem('td');name.append(elem('strong',r.organizer),elem('span','Checked '+dateText(r.verified_on),'hint'));
- tr.append(name,elem('td',r.location),elem('td',r.summary));
+ const competition=r.category.startsWith('competition_');
+ const name=elem('td');name.append(elem('strong',competition?r.title:r.organizer));if(competition)name.append(elem('div',r.organizer,'hint'));name.append(elem('span','Checked '+dateText(r.verified_on),'hint'));
+ const detail=elem('td');if(competition)detail.append(elem('strong',r.entry_fee));detail.append(elem('div',r.summary));
+ tr.append(name,elem('td',r.location),detail);
  const timing=r.application_deadline?'Apply by '+dateText(r.application_deadline):(r.category==='venue'?'Rolling inquiries':'Deadline not listed');
  const dates=r.event_date?'Event begins '+dateText(r.event_date):'';
- const when=elem('td');when.append(elem('strong',timing));if(dates)when.append(elem('span',dates,'hint'));tr.append(when);
- const link=elem('a',r.category==='venue'?'Inquire':'Apply','source');link.href=safeUrl(r.source_url);link.target='_blank';link.rel='noopener noreferrer';
+ const when=elem('td');when.append(elem('strong',timing));if(r.application_opens&&r.application_opens>today())when.append(elem('div','Opens '+dateText(r.application_opens),'hint'));if(dates)when.append(elem('span',dates,'hint'));tr.append(when);
+ const link=elem('a',competition?'Rules':r.category==='venue'?'Inquire':'Apply','source');link.href=safeUrl(r.source_url);link.target='_blank';link.rel='noopener noreferrer';
  const cell=elem('td');cell.append(link);tr.append(cell);
  return tr;
 }
 function render(){
  const q=$('search').value.toLowerCase().trim(),kind=$('category').value;
- const search=r=>[r.organizer,r.location,r.summary,r.category,r.application_deadline||'',r.event_date||''].join(' ').toLowerCase().includes(q);
+ const search=r=>[r.organizer,r.title,r.location,r.summary,r.entry_fee||'',r.category,r.application_deadline||'',r.event_date||''].join(' ').toLowerCase().includes(q);
  const filtered=items.filter(r=>(!kind||r.category===kind)&&search(r));
- const events=filtered.filter(x=>x.category==='festival').sort((a,b)=>(a.application_deadline||a.event_date||'9999').localeCompare(b.application_deadline||b.event_date||'9999')||a.organizer.localeCompare(b.organizer));
- const venues=filtered.filter(x=>x.category==='venue').sort((a,b)=>a.organizer.localeCompare(b.organizer));
- $('festivalRows').replaceChildren(...events.map(createRow));$('venueRows').replaceChildren(...venues.map(createRow));
- $('festivalEmpty').hidden=events.length!==0;$('venueEmpty').hidden=venues.length!==0;
- $('festivals').hidden=kind==='venue';$('venues').hidden=kind==='festival';
+ const groups=[['festival','festivals','festivalRows','festivalEmpty','festivalsPill','festivalCount'],['venue','venues','venueRows','venueEmpty','venuesPill','venueCount'],['competition_free','free-competitions','freeRows','freeEmpty','freePill','freeCount'],['competition_paid','paid-competitions','paidRows','paidEmpty','paidPill','paidCount']];
+ for(const [category,section,rows,empty,pill,count] of groups){
+  const list=filtered.filter(x=>x.category===category).sort((a,b)=>category==='venue'?a.organizer.localeCompare(b.organizer):(a.application_deadline||a.event_date||'9999').localeCompare(b.application_deadline||b.event_date||'9999')||a.organizer.localeCompare(b.organizer));
+  $(rows).replaceChildren(...list.map(createRow));$(empty).hidden=list.length!==0;$(section).hidden=!!kind&&kind!==category;
+  $(pill).textContent=list.length+' results';$(count).textContent=String(items.filter(x=>x.category===category).length);
+ }
  $('totalCount').textContent=String(items.length);
- $('festivalCount').textContent=String(items.filter(x=>x.category==='festival').length);
- $('venueCount').textContent=String(items.filter(x=>x.category==='venue').length);
- $('festivalsPill').textContent=events.length+' results';$('venuesPill').textContent=venues.length+' results';
  $('status').textContent=filtered.length+' current source link'+(filtered.length===1?'':'s')+' match your filters.';
 }
 async function load(){
@@ -164,13 +177,15 @@ async function load(){
   const hash=location.hash;
   if(hash==='#venues')$('category').value='venue';
   else if(hash==='#festivals')$('category').value='festival';
+  else if(hash==='#free-competitions')$('category').value='competition_free';
+  else if(hash==='#paid-competitions')$('category').value='competition_paid';
   render();
-  if(['#venues','#festivals','#all-opportunities'].includes(hash))
+  if(['#venues','#festivals','#free-competitions','#paid-competitions','#all-opportunities'].includes(hash))
    requestAnimationFrame(()=>$(hash.slice(1)).scrollIntoView({block:'start'}));
  }catch(e){
-  $('festivalRows').replaceChildren();$('venueRows').replaceChildren();
-  $('festivalEmpty').hidden=false;$('venueEmpty').hidden=false;
-  $('totalCount').textContent='—';$('festivalCount').textContent='—';$('venueCount').textContent='—';
+  for(const id of ['festivalRows','venueRows','freeRows','paidRows'])$(id).replaceChildren();
+  for(const id of ['festivalEmpty','venueEmpty','freeEmpty','paidEmpty'])$(id).hidden=false;
+  for(const id of ['totalCount','festivalCount','venueCount','freeCount','paidCount'])$(id).textContent='—';
   $('status').textContent='The external opportunity feed cannot be loaded right now. Please use the main booking hub.';
  }
 }
