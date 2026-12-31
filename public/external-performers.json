@@ -1,244 +1,265 @@
 {
   "schema_version": 1,
-  "updated_on": "2026-11-13",
-  "scope": "United States, Canada, United Kingdom, Australia, Ireland and Serbia",
+  "updated_on": "2026-12-30",
+  "scope": "Worldwide directory; initial coverage in 15 countries across six inhabited continents. Not exhaustive.",
   "disclaimer": "External public booking-source references only; no availability guaranteed and none of these performers is represented as an IneedaGig/Connect member.",
   "artists": [
     {
       "id": "external-artist-20261111-001",
       "name": "Old Heimers",
-      "location": "Fort Wayne, IN",
+      "location": "Fort Wayne, IN, United States",
       "genre": "Cover / oldies",
       "format": "duo",
       "source_url": "https://www.thebash.com/singing-pianist/old-heimers",
       "summary": "Local duo offering event music",
-      "reviewed_on": "2026-11-13",
-      "status": "external_booking_source"
+      "reviewed_on": "2026-12-30",
+      "status": "external_booking_source",
+      "source_evidence": "Public performer booking page reviewed 2026-12-30; no availability or response tested."
     },
     {
       "id": "external-artist-20261111-002",
       "name": "The Super Kools",
-      "location": "Warsaw, IN",
+      "location": "Warsaw, IN, United States",
       "genre": "Funk / soul / variety",
       "format": "band",
       "source_url": "https://www.thebash.com/variety-band/the-super-kools",
       "summary": "Event and party band",
-      "reviewed_on": "2026-11-13",
-      "status": "external_booking_source"
+      "reviewed_on": "2026-12-30",
+      "status": "external_booking_source",
+      "source_evidence": "Public performer booking page reviewed 2026-12-30; no availability or response tested."
     },
     {
       "id": "external-artist-20261111-003",
       "name": "Ty Causey",
-      "location": "Fort Wayne, IN",
+      "location": "Fort Wayne, IN, United States",
       "genre": "Soul / variety",
       "format": "flexible",
       "source_url": "https://www.thebash.com/variety-band/ty-causey",
       "summary": "Singer and live entertainment",
-      "reviewed_on": "2026-11-13",
-      "status": "external_booking_source"
+      "reviewed_on": "2026-12-30",
+      "status": "external_booking_source",
+      "source_evidence": "Public performer booking page reviewed 2026-12-30; no availability or response tested."
     },
     {
       "id": "external-artist-20261111-004",
       "name": "Off The Hook Indy",
-      "location": "Fishers, IN",
+      "location": "Fishers, IN, United States",
       "genre": "Pop / rock / variety",
       "format": "band",
       "source_url": "https://www.thebash.com/cover-band/off-the-hook-indy",
       "summary": "Party and event performances",
-      "reviewed_on": "2026-11-13",
-      "status": "external_booking_source"
+      "reviewed_on": "2026-12-30",
+      "status": "external_booking_source",
+      "source_evidence": "Public performer booking page reviewed 2026-12-30; no availability or response tested."
     },
     {
       "id": "external-artist-20261111-005",
       "name": "Stringtown Trio",
-      "location": "Mason, MI",
+      "location": "Mason, MI, United States",
       "genre": "Celtic / roots",
       "format": "band",
       "source_url": "https://www.thebash.com/celtic-band/stringtown-trio",
       "summary": "Celtic roots trio",
-      "reviewed_on": "2026-11-13",
-      "status": "external_booking_source"
+      "reviewed_on": "2026-12-30",
+      "status": "external_booking_source",
+      "source_evidence": "Public performer booking page reviewed 2026-12-30; no availability or response tested."
     },
     {
       "id": "external-artist-20261111-006",
       "name": "Brad Kelsey Band",
-      "location": "Fort Wayne, IN",
+      "location": "Fort Wayne, IN, United States",
       "genre": "Blues / rock",
       "format": "band",
       "source_url": "https://www.thebash.com/blues-band/brad-kelsey-band",
       "summary": "Blues band with regional travel",
-      "reviewed_on": "2026-11-12",
-      "status": "external_booking_source"
+      "reviewed_on": "2026-12-30",
+      "status": "external_booking_source",
+      "source_evidence": "Public performer booking page reviewed 2026-12-30; no availability or response tested."
     },
     {
       "id": "external-artist-20261111-007",
       "name": "The Tejas Mariachi",
-      "location": "Austin, TX",
+      "location": "Austin, TX, United States",
       "genre": "Mariachi / Latin",
       "format": "ensemble",
       "source_url": "https://www.gigsalad.com/the_tejas_mariachi_austin",
       "summary": "Mariachi ensemble; nationwide travel advertised",
-      "reviewed_on": "2026-11-13",
-      "status": "external_booking_source"
+      "reviewed_on": "2026-12-30",
+      "status": "external_booking_source",
+      "source_evidence": "Public performer booking page reviewed 2026-12-30; no availability or response tested."
     },
     {
       "id": "external-artist-20261111-008",
       "name": "The McKinleys",
-      "location": "Austin, TX",
+      "location": "Austin, TX, United States",
       "genre": "Bluegrass / roots",
       "format": "duo",
       "source_url": "https://www.gigsalad.com/the_mckinleys_austin",
       "summary": "Bluegrass event music",
-      "reviewed_on": "2026-11-13",
-      "status": "external_booking_source"
+      "reviewed_on": "2026-12-30",
+      "status": "external_booking_source",
+      "source_evidence": "Public performer booking page reviewed 2026-12-30; no availability or response tested."
     },
     {
       "id": "external-artist-20261111-009",
       "name": "Sam Johnson",
-      "location": "Boston, MA",
+      "location": "Scottsdale, AZ, United States",
       "genre": "Cover / pop",
       "format": "flexible",
       "source_url": "https://www.gigsalad.com/samjohnson",
       "summary": "Solo and band booking profile",
-      "reviewed_on": "2026-11-13",
-      "status": "external_booking_source"
+      "reviewed_on": "2026-12-30",
+      "status": "external_booking_source",
+      "source_evidence": "Public performer booking page reviewed 2026-12-30; no availability or response tested."
     },
     {
       "id": "external-artist-20261111-010",
       "name": "Cecy Santana",
-      "location": "Chicago, IL",
+      "location": "Chicago, IL, United States",
       "genre": "Pop / cover",
       "format": "flexible",
       "source_url": "https://www.gigsalad.com/cecy_santana_chicago",
       "summary": "Live cover and event music",
-      "reviewed_on": "2026-11-13",
-      "status": "external_booking_source"
+      "reviewed_on": "2026-12-30",
+      "status": "external_booking_source",
+      "source_evidence": "Public performer booking page reviewed 2026-12-30; no availability or response tested."
     },
     {
       "id": "external-artist-20261111-011",
       "name": "Chicago Rock Exchange",
-      "location": "Chicago, IL",
+      "location": "Chicago, IL, United States",
       "genre": "Classic rock",
       "format": "band",
       "source_url": "https://www.gigsalad.com/chicago_rock_exchange_winnetka",
       "summary": "Classic rock group",
-      "reviewed_on": "2026-11-13",
-      "status": "external_booking_source"
+      "reviewed_on": "2026-12-30",
+      "status": "external_booking_source",
+      "source_evidence": "Public performer booking page reviewed 2026-12-30; no availability or response tested."
     },
     {
       "id": "external-artist-20261111-012",
       "name": "Windy City Strings",
-      "location": "Chicago, IL",
+      "location": "Chicago, IL, United States",
       "genre": "Classical / strings",
       "format": "ensemble",
       "source_url": "https://www.gigsalad.com/windy_city_strings_chicago",
       "summary": "String ensemble for events",
-      "reviewed_on": "2026-11-13",
-      "status": "external_booking_source"
+      "reviewed_on": "2026-12-30",
+      "status": "external_booking_source",
+      "source_evidence": "Public performer booking page reviewed 2026-12-30; no availability or response tested."
     },
     {
       "id": "external-artist-20261111-013",
       "name": "Raleigh Keegan",
-      "location": "Nashville, TN",
+      "location": "Nashville, TN, United States",
       "genre": "Country",
       "format": "flexible",
       "source_url": "https://www.gigsalad.com/raleigh_keegan",
       "summary": "Country artist and band",
-      "reviewed_on": "2026-11-13",
-      "status": "external_booking_source"
+      "reviewed_on": "2026-12-30",
+      "status": "external_booking_source",
+      "source_evidence": "Public performer booking page reviewed 2026-12-30; no availability or response tested."
     },
     {
       "id": "external-artist-20261111-014",
       "name": "Justin & The SwingBeats",
-      "location": "Washington, DC",
+      "location": "Phoenix, AZ, United States",
       "genre": "Swing / party",
       "format": "band",
       "source_url": "https://www.gigsalad.com/justin_the_swingbeats_las_vegas",
       "summary": "Party and swing performances",
-      "reviewed_on": "2026-11-13",
-      "status": "external_booking_source"
+      "reviewed_on": "2026-12-30",
+      "status": "external_booking_source",
+      "source_evidence": "Public performer booking page reviewed 2026-12-30; no availability or response tested."
     },
     {
       "id": "external-artist-20261111-015",
       "name": "Tom Frye / Frye Family Band",
-      "location": "Nashville, TN",
+      "location": "Bryant, IN, United States",
       "genre": "Christian / gospel",
       "format": "band",
       "source_url": "https://www.gigsalad.com/tom_fryefrye_family_band_bryant",
       "summary": "Gospel and family band",
-      "reviewed_on": "2026-11-13",
-      "status": "external_booking_source"
+      "reviewed_on": "2026-12-30",
+      "status": "external_booking_source",
+      "source_evidence": "Public performer booking page reviewed 2026-12-30; no availability or response tested."
     },
     {
       "id": "external-artist-20261111-016",
       "name": "Good Co",
-      "location": "Seattle, WA",
+      "location": "Seattle, WA, United States",
       "genre": "Swing / electroswing",
       "format": "band",
       "source_url": "https://www.gigsalad.com/good_co_seattle",
       "summary": "Swing and event band",
-      "reviewed_on": "2026-11-13",
-      "status": "external_booking_source"
+      "reviewed_on": "2026-12-30",
+      "status": "external_booking_source",
+      "source_evidence": "Public performer booking page reviewed 2026-12-30; no availability or response tested."
     },
     {
       "id": "external-artist-20261111-017",
       "name": "The Apollo Trio",
-      "location": "Phoenix, AZ",
+      "location": "Phoenix, AZ, United States",
       "genre": "Jazz / standards",
       "format": "ensemble",
       "source_url": "https://www.gigsalad.com/theapollotrio",
       "summary": "Jazz trio with event booking",
-      "reviewed_on": "2026-11-13",
-      "status": "external_booking_source"
+      "reviewed_on": "2026-12-30",
+      "status": "external_booking_source",
+      "source_evidence": "Public performer booking page reviewed 2026-12-30; no availability or response tested."
     },
     {
       "id": "external-artist-20261111-018",
       "name": "Eden Lane Jazz Band",
-      "location": "Seattle, WA",
+      "location": "Seattle, WA, United States",
       "genre": "Jazz",
       "format": "band",
       "source_url": "https://www.gigsalad.com/eden_lane_jazz_band_seattle",
       "summary": "Jazz and event music",
-      "reviewed_on": "2026-11-13",
-      "status": "external_booking_source"
+      "reviewed_on": "2026-12-30",
+      "status": "external_booking_source",
+      "source_evidence": "Public performer booking page reviewed 2026-12-30; no availability or response tested."
     },
     {
       "id": "external-artist-20261111-019",
       "name": "The Keene Singers",
-      "location": "Denver, CO",
+      "location": "Beverly Hills, CA, United States",
       "genre": "A cappella / choir",
       "format": "ensemble",
       "source_url": "https://www.gigsalad.com/the_keene_singers_beverly_hills",
       "summary": "Custom vocal ensembles and choirs",
-      "reviewed_on": "2026-11-13",
-      "status": "external_booking_source"
+      "reviewed_on": "2026-12-30",
+      "status": "external_booking_source",
+      "source_evidence": "Public performer booking page reviewed 2026-12-30; no availability or response tested."
     },
     {
       "id": "external-artist-20261111-020",
       "name": "Denver Jazz Quartet and Soloist",
-      "location": "Littleton, CO",
+      "location": "Littleton, CO, United States",
       "genre": "Jazz",
       "format": "flexible",
       "source_url": "https://www.gigsalad.com/denver_jazz_quartet_and_soloist_littleton",
       "summary": "Jazz quartet or soloist",
-      "reviewed_on": "2026-11-13",
-      "status": "external_booking_source"
+      "reviewed_on": "2026-12-30",
+      "status": "external_booking_source",
+      "source_evidence": "Public performer booking page reviewed 2026-12-30; no availability or response tested."
     },
     {
       "id": "external-artist-20261111-021",
       "name": "Gerry Beaudoin Trio",
-      "location": "Boston, MA",
+      "location": "Boston, MA, United States",
       "genre": "Jazz",
       "format": "ensemble",
       "source_url": "https://www.gigsalad.com/gbeaudoin",
       "summary": "Jazz trio",
-      "reviewed_on": "2026-11-13",
-      "status": "external_booking_source"
+      "reviewed_on": "2026-12-30",
+      "status": "external_booking_source",
+      "source_evidence": "Public performer booking page reviewed 2026-12-30; no availability or response tested."
     },
     {
       "id": "external-artist-20261111-022",
       "name": "Bill McGoldrick Acoustic Duo",
-      "location": "Boston, MA",
+      "location": "Boston, MA, United States",
       "genre": "Acoustic / cover",
       "format": "duo",
       "source_url": "https://www.gigsalad.com/the_bill_mcgoldrick_acoustic_duo_-_featuring",
@@ -249,282 +270,307 @@
     {
       "id": "external-artist-20261111-023",
       "name": "Mike McLeod Music",
-      "location": "Atlanta, GA",
+      "location": "Atlanta, GA, United States",
       "genre": "Cover / variety",
       "format": "flexible",
       "source_url": "https://www.gigsalad.com/mike_mcleod_music_atlanta",
       "summary": "Live acoustic and group options",
-      "reviewed_on": "2026-11-13",
-      "status": "external_booking_source"
+      "reviewed_on": "2026-12-30",
+      "status": "external_booking_source",
+      "source_evidence": "Public performer booking page reviewed 2026-12-30; no availability or response tested."
     },
     {
       "id": "external-artist-20261111-024",
       "name": "The Hits Squad",
-      "location": "Atlanta, GA",
+      "location": "Atlanta, GA, United States",
       "genre": "Classic rock",
       "format": "band",
       "source_url": "https://www.gigsalad.com/the_hits_squad_alpharetta",
       "summary": "Classic rock band",
-      "reviewed_on": "2026-11-13",
-      "status": "external_booking_source"
+      "reviewed_on": "2026-12-30",
+      "status": "external_booking_source",
+      "source_evidence": "Public performer booking page reviewed 2026-12-30; no availability or response tested."
     },
     {
       "id": "external-artist-20261111-025",
       "name": "JMeel",
-      "location": "Atlanta, GA",
+      "location": "Atlanta, GA, United States",
       "genre": "Cover / R&B",
       "format": "flexible",
       "source_url": "https://www.gigsalad.com/jmeel_atlanta",
       "summary": "Solo and group event music",
-      "reviewed_on": "2026-11-13",
-      "status": "external_booking_source"
+      "reviewed_on": "2026-12-30",
+      "status": "external_booking_source",
+      "source_evidence": "Public performer booking page reviewed 2026-12-30; no availability or response tested."
     },
     {
       "id": "external-artist-20261111-026",
       "name": "Used Groove",
-      "location": "Atlanta, GA",
+      "location": "Atlanta, GA, United States",
       "genre": "Cover / variety",
       "format": "band",
       "source_url": "https://www.gigsalad.com/used_groove_atlanta",
       "summary": "Variety band",
-      "reviewed_on": "2026-11-13",
-      "status": "external_booking_source"
+      "reviewed_on": "2026-12-30",
+      "status": "external_booking_source",
+      "source_evidence": "Public performer booking page reviewed 2026-12-30; no availability or response tested."
     },
     {
       "id": "external-artist-20261111-027",
       "name": "Orlando Contreras Jr",
-      "location": "Miami, FL",
+      "location": "Miami, FL, United States",
       "genre": "Latin",
       "format": "band",
       "source_url": "https://www.gigsalad.com/orlando_contreras_jr_miami",
       "summary": "Latin live music",
-      "reviewed_on": "2026-11-13",
-      "status": "external_booking_source"
+      "reviewed_on": "2026-12-30",
+      "status": "external_booking_source",
+      "source_evidence": "Public performer booking page reviewed 2026-12-30; no availability or response tested."
     },
     {
       "id": "external-artist-20261111-028",
       "name": "Main Event Entertainment Group",
-      "location": "Miami, FL",
+      "location": "Miami, FL, United States",
       "genre": "Brass / jazz",
       "format": "ensemble",
       "source_url": "https://www.gigsalad.com/main_event_entertainment_group_miami",
       "summary": "Brass and event ensemble",
-      "reviewed_on": "2026-11-13",
-      "status": "external_booking_source"
+      "reviewed_on": "2026-12-30",
+      "status": "external_booking_source",
+      "source_evidence": "Public performer booking page reviewed 2026-12-30; no availability or response tested."
     },
     {
       "id": "external-artist-20261111-029",
       "name": "Daughter & Dad Live Music",
-      "location": "Miami, FL",
+      "location": "Miami, FL, United States",
       "genre": "Acoustic",
       "format": "duo",
       "source_url": "https://www.gigsalad.com/daughter_dad_live_music_miami",
       "summary": "Family acoustic duo",
-      "reviewed_on": "2026-11-13",
-      "status": "external_booking_source"
+      "reviewed_on": "2026-12-30",
+      "status": "external_booking_source",
+      "source_evidence": "Public performer booking page reviewed 2026-12-30; no availability or response tested."
     },
     {
       "id": "external-artist-20261111-030",
       "name": "Mariachi Ases de Mexico",
-      "location": "Hollywood, FL",
+      "location": "Hollywood, FL, United States",
       "genre": "Mariachi",
       "format": "ensemble",
       "source_url": "https://www.gigsalad.com/mariachi_ases_de_mexico_hollywood",
       "summary": "Mariachi music for events",
-      "reviewed_on": "2026-11-13",
-      "status": "external_booking_source"
+      "reviewed_on": "2026-12-30",
+      "status": "external_booking_source",
+      "source_evidence": "Public performer booking page reviewed 2026-12-30; no availability or response tested."
     },
     {
       "id": "external-artist-20261111-031",
       "name": "Shake Rattle & Roll Pianos - Midwest",
-      "location": "Columbus, OH",
+      "location": "Columbus, OH, United States",
       "genre": "Dueling pianos",
       "format": "ensemble",
       "source_url": "https://www.gigsalad.com/shake_rattle_roll_pianos_-_midwest_col",
       "summary": "Interactive piano entertainment",
-      "reviewed_on": "2026-11-13",
-      "status": "external_booking_source"
+      "reviewed_on": "2026-12-30",
+      "status": "external_booking_source",
+      "source_evidence": "Public performer booking page reviewed 2026-12-30; no availability or response tested."
     },
     {
       "id": "external-artist-20261111-032",
       "name": "Prickly Pair Jazz",
-      "location": "Phoenix, AZ",
+      "location": "Phoenix, AZ, United States",
       "genre": "Jazz / bossa nova",
       "format": "duo",
       "source_url": "https://www.gigsalad.com/prickly_pair_jazz",
       "summary": "Jazz guitar and bass duo",
-      "reviewed_on": "2026-11-13",
-      "status": "external_booking_source"
+      "reviewed_on": "2026-12-30",
+      "status": "external_booking_source",
+      "source_evidence": "Public performer booking page reviewed 2026-12-30; no availability or response tested."
     },
     {
       "id": "external-artist-20261111-033",
       "name": "Nuance Jazz",
-      "location": "Phoenix, AZ",
+      "location": "Phoenix, AZ, United States",
       "genre": "Jazz",
       "format": "ensemble",
       "source_url": "https://www.gigsalad.com/nuance_jazz_phoenix",
       "summary": "Jazz ensemble",
-      "reviewed_on": "2026-11-13",
-      "status": "external_booking_source"
+      "reviewed_on": "2026-12-30",
+      "status": "external_booking_source",
+      "source_evidence": "Public performer booking page reviewed 2026-12-30; no availability or response tested."
     },
     {
       "id": "external-artist-20261111-034",
       "name": "JT Trawick",
-      "location": "Portland, OR",
+      "location": "Portland, OR, United States",
       "genre": "Country / acoustic",
       "format": "flexible",
       "source_url": "https://www.gigsalad.com/jt_trawick_portland",
       "summary": "Country singer and band",
-      "reviewed_on": "2026-11-13",
-      "status": "external_booking_source"
+      "reviewed_on": "2026-12-30",
+      "status": "external_booking_source",
+      "source_evidence": "Public performer booking page reviewed 2026-12-30; no availability or response tested."
     },
     {
       "id": "external-artist-20261111-035",
       "name": "Dan Schlesinger",
-      "location": "Portland, OR",
+      "location": "Portland, OR, United States",
       "genre": "Jazz / piano",
       "format": "solo",
       "source_url": "https://www.gigsalad.com/dan_schlesinger_portland",
       "summary": "Solo jazz musician",
-      "reviewed_on": "2026-11-13",
-      "status": "external_booking_source"
+      "reviewed_on": "2026-12-30",
+      "status": "external_booking_source",
+      "source_evidence": "Public performer booking page reviewed 2026-12-30; no availability or response tested."
     },
     {
       "id": "external-artist-20261111-036",
       "name": "Mariachi King",
-      "location": "Los Angeles, CA",
+      "location": "Los Angeles, CA, United States",
       "genre": "Mariachi",
       "format": "ensemble",
       "source_url": "https://www.gigsalad.com/mariachi_king",
       "summary": "Mariachi group",
-      "reviewed_on": "2026-11-13",
-      "status": "external_booking_source"
+      "reviewed_on": "2026-12-30",
+      "status": "external_booking_source",
+      "source_evidence": "Public performer booking page reviewed 2026-12-30; no availability or response tested."
     },
     {
       "id": "external-artist-20261111-037",
       "name": "Mark & The Evening Beat",
-      "location": "Anaheim, CA",
+      "location": "Anaheim, CA, United States",
       "genre": "Jazz / swing",
       "format": "band",
       "source_url": "https://www.gigsalad.com/mark_the_evening_beat",
       "summary": "Swing and event band",
-      "reviewed_on": "2026-11-13",
-      "status": "external_booking_source"
+      "reviewed_on": "2026-12-30",
+      "status": "external_booking_source",
+      "source_evidence": "Public performer booking page reviewed 2026-12-30; no availability or response tested."
     },
     {
       "id": "external-artist-20261111-038",
       "name": "Adam Moezinia Trio",
-      "location": "New York City, NY",
+      "location": "New York City, NY, United States",
       "genre": "Jazz",
       "format": "ensemble",
       "source_url": "https://www.gigsalad.com/adam_moezinia_trio_new_york_city",
       "summary": "Jazz trio for events",
-      "reviewed_on": "2026-11-13",
-      "status": "external_booking_source"
+      "reviewed_on": "2026-12-30",
+      "status": "external_booking_source",
+      "source_evidence": "Public performer booking page reviewed 2026-12-30; no availability or response tested."
     },
     {
       "id": "external-artist-20261111-039",
       "name": "The Tee-Tones",
-      "location": "New York City, NY",
+      "location": "New York City, NY, United States",
       "genre": "Motown / soul",
       "format": "band",
       "source_url": "https://www.gigsalad.com/the_tee-tones_new_york_city",
       "summary": "Motown group",
-      "reviewed_on": "2026-11-13",
-      "status": "external_booking_source"
+      "reviewed_on": "2026-12-30",
+      "status": "external_booking_source",
+      "source_evidence": "Public performer booking page reviewed 2026-12-30; no availability or response tested."
     },
     {
       "id": "external-artist-20261111-040",
       "name": "3 West",
-      "location": "Lancaster, PA",
+      "location": "Lancaster, PA, United States",
       "genre": "Acoustic",
       "format": "duo",
       "source_url": "https://www.gigsalad.com/3_west_lancaster",
       "summary": "Acoustic group",
-      "reviewed_on": "2026-11-13",
-      "status": "external_booking_source"
+      "reviewed_on": "2026-12-30",
+      "status": "external_booking_source",
+      "source_evidence": "Public performer booking page reviewed 2026-12-30; no availability or response tested."
     },
     {
       "id": "external-artist-20261111-041",
       "name": "The Telesmar Trio",
-      "location": "New York City, NY",
+      "location": "New York City, NY, United States",
       "genre": "Jazz",
       "format": "ensemble",
       "source_url": "https://www.gigsalad.com/the_telesmar_trio_newhall",
       "summary": "Jazz trio",
-      "reviewed_on": "2026-11-13",
-      "status": "external_booking_source"
+      "reviewed_on": "2026-12-30",
+      "status": "external_booking_source",
+      "source_evidence": "Public performer booking page reviewed 2026-12-30; no availability or response tested."
     },
     {
       "id": "external-artist-20261111-042",
       "name": "Cuarteto Guataca",
-      "location": "New York City, NY",
+      "location": "New York City, NY, United States",
       "genre": "Latin",
       "format": "ensemble",
       "source_url": "https://www.gigsalad.com/cuarteto_guataca_new_york_city",
       "summary": "Latin ensemble",
-      "reviewed_on": "2026-11-13",
-      "status": "external_booking_source"
+      "reviewed_on": "2026-12-30",
+      "status": "external_booking_source",
+      "source_evidence": "Public performer booking page reviewed 2026-12-30; no availability or response tested."
     },
     {
       "id": "external-artist-20261111-043",
       "name": "Cold Weather Company",
-      "location": "New York City, NY",
+      "location": "New York City, NY, United States",
       "genre": "Acoustic / folk",
       "format": "band",
       "source_url": "https://www.gigsalad.com/cold_weather_company_new_brunswick",
       "summary": "Acoustic indie group",
-      "reviewed_on": "2026-11-13",
-      "status": "external_booking_source"
+      "reviewed_on": "2026-12-30",
+      "status": "external_booking_source",
+      "source_evidence": "Public performer booking page reviewed 2026-12-30; no availability or response tested."
     },
     {
       "id": "external-artist-20261111-044",
       "name": "Nadine and her Soul of New York Band",
-      "location": "New York City, NY",
+      "location": "New York City, NY, United States",
       "genre": "Soul / party",
       "format": "band",
       "source_url": "https://www.gigsalad.com/nadine_and_her_soul_of_new_york_band",
       "summary": "Soul and party band",
-      "reviewed_on": "2026-11-13",
-      "status": "external_booking_source"
+      "reviewed_on": "2026-12-30",
+      "status": "external_booking_source",
+      "source_evidence": "Public performer booking page reviewed 2026-12-30; no availability or response tested."
     },
     {
       "id": "external-artist-20261111-045",
       "name": "The Niche",
-      "location": "New York City, NY",
+      "location": "New York City, NY, United States",
       "genre": "Wedding / pop",
       "format": "band",
       "source_url": "https://www.gigsalad.com/the_niche_fort_lee",
       "summary": "Wedding and event band",
-      "reviewed_on": "2026-11-13",
-      "status": "external_booking_source"
+      "reviewed_on": "2026-12-30",
+      "status": "external_booking_source",
+      "source_evidence": "Public performer booking page reviewed 2026-12-30; no availability or response tested."
     },
     {
       "id": "external-artist-20261111-046",
       "name": "Falkyn",
-      "location": "Biddeford, ME",
+      "location": "Biddeford, ME, United States",
       "genre": "Alternative / original rock",
       "format": "band",
       "source_url": "https://falkynband.com/booking-inquiry/",
       "summary": "Official booking inquiry form",
-      "reviewed_on": "2026-11-13",
-      "status": "external_booking_source"
+      "reviewed_on": "2026-12-30",
+      "status": "external_booking_source",
+      "source_evidence": "Public performer booking page reviewed 2026-12-30; no availability or response tested."
     },
     {
       "id": "external-artist-20261111-047",
       "name": "Dondria",
-      "location": "Atlanta, GA",
+      "location": "Atlanta, GA, United States",
       "genre": "R&B / soul",
       "format": "solo",
       "source_url": "https://www.dondria.com/booking",
       "summary": "Official booking page for live performances, festivals and private events; availability and pricing require inquiry.",
-      "reviewed_on": "2026-11-13",
-      "status": "external_booking_source"
+      "reviewed_on": "2026-12-30",
+      "status": "external_booking_source",
+      "source_evidence": "Public performer booking page reviewed 2026-12-30; no availability or response tested."
     },
     {
       "id": "external-artist-20261111-048",
       "name": "Tantric",
-      "location": "Louisville, KY",
+      "location": "Louisville, KY, United States",
       "genre": "Rock",
       "format": "band",
       "source_url": "https://tantricofficial.com/",
@@ -540,8 +586,9 @@
       "format": "ensemble",
       "source_url": "https://theplatters.com/",
       "summary": "Official band performance booking inquiries",
-      "reviewed_on": "2026-11-13",
-      "status": "external_booking_source"
+      "reviewed_on": "2026-12-30",
+      "status": "external_booking_source",
+      "source_evidence": "Public performer booking page reviewed 2026-12-30; no availability or response tested."
     },
     {
       "id": "external-ca-20261111-001",
@@ -551,8 +598,9 @@
       "format": "band",
       "source_url": "https://www.theacproject.ca/booking-inquiry",
       "summary": "Toronto live band taking event, wedding and concert inquiries.",
-      "reviewed_on": "2026-11-13",
-      "status": "external_booking_source"
+      "reviewed_on": "2026-12-30",
+      "status": "external_booking_source",
+      "source_evidence": "Public performer booking page reviewed 2026-12-30; no availability or response tested."
     },
     {
       "id": "external-ca-20261111-002",
@@ -562,8 +610,9 @@
       "format": "band",
       "source_url": "https://www.thecovernotes.ca/",
       "summary": "Ontario cover band with a public event-booking contact.",
-      "reviewed_on": "2026-11-13",
-      "status": "external_booking_source"
+      "reviewed_on": "2026-12-30",
+      "status": "external_booking_source",
+      "source_evidence": "Public performer booking page reviewed 2026-12-30; no availability or response tested."
     },
     {
       "id": "external-ca-20261111-003",
@@ -573,8 +622,9 @@
       "format": "band",
       "source_url": "https://memorylanetoronto.com/contact",
       "summary": "Event and wedding band offering booking inquiries.",
-      "reviewed_on": "2026-11-13",
-      "status": "external_booking_source"
+      "reviewed_on": "2026-12-30",
+      "status": "external_booking_source",
+      "source_evidence": "Public performer booking page reviewed 2026-12-30; no availability or response tested."
     },
     {
       "id": "external-ca-20261111-004",
@@ -584,8 +634,9 @@
       "format": "band",
       "source_url": "https://soular.ca/contact/",
       "summary": "Live group with an event quotation and contact form.",
-      "reviewed_on": "2026-11-13",
-      "status": "external_booking_source"
+      "reviewed_on": "2026-12-30",
+      "status": "external_booking_source",
+      "source_evidence": "Public performer booking page reviewed 2026-12-30; no availability or response tested."
     },
     {
       "id": "external-ca-20261111-005",
@@ -595,8 +646,9 @@
       "format": "band",
       "source_url": "https://chandraraye.ca/book-us",
       "summary": "Toronto funk and soul group with a public booking request.",
-      "reviewed_on": "2026-11-13",
-      "status": "external_booking_source"
+      "reviewed_on": "2026-12-30",
+      "status": "external_booking_source",
+      "source_evidence": "Public performer booking page reviewed 2026-12-30; no availability or response tested."
     },
     {
       "id": "external-ca-20261111-006",
@@ -606,8 +658,9 @@
       "format": "ensemble",
       "source_url": "https://vancouverjazz.ca/contact/",
       "summary": "Trio accepting private and corporate event requests.",
-      "reviewed_on": "2026-11-13",
-      "status": "external_booking_source"
+      "reviewed_on": "2026-12-30",
+      "status": "external_booking_source",
+      "source_evidence": "Public performer booking page reviewed 2026-12-30; no availability or response tested."
     },
     {
       "id": "external-ca-20261111-007",
@@ -617,8 +670,9 @@
       "format": "ensemble",
       "source_url": "https://www.stolenmomentsjazz.ca/",
       "summary": "Vancouver jazz trio offering event-date inquiries and flexible lineups.",
-      "reviewed_on": "2026-11-13",
-      "status": "external_booking_source"
+      "reviewed_on": "2026-12-30",
+      "status": "external_booking_source",
+      "source_evidence": "Public performer booking page reviewed 2026-12-30; no availability or response tested."
     },
     {
       "id": "external-ca-20261111-008",
@@ -628,8 +682,9 @@
       "format": "ensemble",
       "source_url": "https://vancouverjazzorchestra.ca/contact/",
       "summary": "Large jazz ensemble with 7-, 10- and 17-piece booking formats.",
-      "reviewed_on": "2026-11-13",
-      "status": "external_booking_source"
+      "reviewed_on": "2026-12-30",
+      "status": "external_booking_source",
+      "source_evidence": "Public performer booking page reviewed 2026-12-30; no availability or response tested."
     },
     {
       "id": "external-ca-20261111-009",
@@ -639,8 +694,9 @@
       "format": "ensemble",
       "source_url": "https://fullhousejazz.ca/",
       "summary": "Big band inviting private-event and community performance bookings.",
-      "reviewed_on": "2026-11-13",
-      "status": "external_booking_source"
+      "reviewed_on": "2026-12-30",
+      "status": "external_booking_source",
+      "source_evidence": "Public performer booking page reviewed 2026-12-30; no availability or response tested."
     },
     {
       "id": "external-ca-20261111-010",
@@ -650,8 +706,9 @@
       "format": "band",
       "source_url": "https://www.getambushed.com/",
       "summary": "Touring live band accepting festivals, fairs and private event inquiries.",
-      "reviewed_on": "2026-11-13",
-      "status": "external_booking_source"
+      "reviewed_on": "2026-12-30",
+      "status": "external_booking_source",
+      "source_evidence": "Public performer booking page reviewed 2026-12-30; no availability or response tested."
     },
     {
       "id": "external-ca-20261111-011",
@@ -661,8 +718,9 @@
       "format": "solo",
       "source_url": "https://gkhmusic.ca/",
       "summary": "Ottawa musician offering performance-booking inquiries.",
-      "reviewed_on": "2026-11-13",
-      "status": "external_booking_source"
+      "reviewed_on": "2026-12-30",
+      "status": "external_booking_source",
+      "source_evidence": "Public performer booking page reviewed 2026-12-30; no availability or response tested."
     },
     {
       "id": "external-ca-20261111-012",
@@ -672,8 +730,9 @@
       "format": "band",
       "source_url": "https://scottkellyandthedynamics.ca/contact",
       "summary": "Ottawa band accepting original-music and cover-set bookings.",
-      "reviewed_on": "2026-11-13",
-      "status": "external_booking_source"
+      "reviewed_on": "2026-12-30",
+      "status": "external_booking_source",
+      "source_evidence": "Public performer booking page reviewed 2026-12-30; no availability or response tested."
     },
     {
       "id": "external-ca-20261111-013",
@@ -683,8 +742,9 @@
       "format": "flexible",
       "source_url": "https://andymacdonaldmusic.ca/reservation/",
       "summary": "Montréal bandleader offering solo through small-group jazz engagements.",
-      "reviewed_on": "2026-11-13",
-      "status": "external_booking_source"
+      "reviewed_on": "2026-12-30",
+      "status": "external_booking_source",
+      "source_evidence": "Public performer booking page reviewed 2026-12-30; no availability or response tested."
     },
     {
       "id": "external-ca-20261111-014",
@@ -694,8 +754,9 @@
       "format": "flexible",
       "source_url": "https://jenniferhanson.ca/make-a-booking",
       "summary": "Winnipeg performer offering several band and trio formats for events.",
-      "reviewed_on": "2026-11-13",
-      "status": "external_booking_source"
+      "reviewed_on": "2026-12-30",
+      "status": "external_booking_source",
+      "source_evidence": "Public performer booking page reviewed 2026-12-30; no availability or response tested."
     },
     {
       "id": "external-ca-20261111-015",
@@ -705,8 +766,9 @@
       "format": "ensemble",
       "source_url": "https://www.goldstreamquartet.com/booking-info/",
       "summary": "Victoria-based string ensemble with an event-quote request.",
-      "reviewed_on": "2026-11-13",
-      "status": "external_booking_source"
+      "reviewed_on": "2026-12-30",
+      "status": "external_booking_source",
+      "source_evidence": "Public performer booking page reviewed 2026-12-30; no availability or response tested."
     },
     {
       "id": "external-ca-20261111-016",
@@ -716,8 +778,9 @@
       "format": "band",
       "source_url": "https://www.shenanigansband.ca/",
       "summary": "Victoria live band with a public event-booking inquiry.",
-      "reviewed_on": "2026-11-13",
-      "status": "external_booking_source"
+      "reviewed_on": "2026-12-30",
+      "status": "external_booking_source",
+      "source_evidence": "Public performer booking page reviewed 2026-12-30; no availability or response tested."
     },
     {
       "id": "external-ca-20261111-017",
@@ -727,8 +790,9 @@
       "format": "duo",
       "source_url": "https://thefinetuners.ca/booking-weddings-for-2027-2027-voted-best-in-wedding-entertainment-2025/",
       "summary": "Halifax violin and DJ duo inviting 2026–27 event inquiries.",
-      "reviewed_on": "2026-11-13",
-      "status": "external_booking_source"
+      "reviewed_on": "2026-12-30",
+      "status": "external_booking_source",
+      "source_evidence": "Public performer booking page reviewed 2026-12-30; no availability or response tested."
     },
     {
       "id": "external-ca-20261111-018",
@@ -738,19 +802,21 @@
       "format": "solo",
       "source_url": "https://tktheartistmusic.com/contact/",
       "summary": "Victoria performer accepting festivals, event and collaboration bookings.",
-      "reviewed_on": "2026-11-13",
-      "status": "external_booking_source"
+      "reviewed_on": "2026-12-30",
+      "status": "external_booking_source",
+      "source_evidence": "Public performer booking page reviewed 2026-12-30; no availability or response tested."
     },
     {
       "id": "external-artist-20261112-001",
       "name": "The Heists",
-      "location": "Juneau, AK",
+      "location": "Juneau, AK, United States",
       "genre": "Folk / bluegrass / country",
       "format": "duo",
       "source_url": "https://www.the-heists.com/",
       "summary": "Alaska acoustic duo with an official public booking-inquiry route; dates and terms require inquiry.",
-      "reviewed_on": "2026-11-13",
-      "status": "external_booking_source"
+      "reviewed_on": "2026-12-30",
+      "status": "external_booking_source",
+      "source_evidence": "Public performer booking page reviewed 2026-12-30; no availability or response tested."
     },
     {
       "id": "external-gb-20261112-001",
@@ -760,8 +826,9 @@
       "format": "flexible",
       "source_url": "https://www.trulymedleydeeply.com/contact",
       "summary": "UK-based medley duo with saxophone and larger lineups by request; official booking contact page.",
-      "reviewed_on": "2026-11-13",
-      "status": "external_booking_source"
+      "reviewed_on": "2026-12-30",
+      "status": "external_booking_source",
+      "source_evidence": "Public performer booking page reviewed 2026-12-30; no availability or response tested."
     },
     {
       "id": "external-au-20261112-001",
@@ -771,8 +838,9 @@
       "format": "band",
       "source_url": "https://www.bakerboysband.com.au/contact",
       "summary": "Custom 3–14-piece event band; official inquiry form, with date, lineup and quote confirmed directly.",
-      "reviewed_on": "2026-11-13",
-      "status": "external_booking_source"
+      "reviewed_on": "2026-12-30",
+      "status": "external_booking_source",
+      "source_evidence": "Public performer booking page reviewed 2026-12-30; no availability or response tested."
     },
     {
       "id": "external-ie-20261112-001",
@@ -782,8 +850,9 @@
       "format": "band",
       "source_url": "https://springbreak80s.com/contact/",
       "summary": "Official booking route for private parties, weddings and charity events; dates and terms require inquiry.",
-      "reviewed_on": "2026-11-13",
-      "status": "external_booking_source"
+      "reviewed_on": "2026-12-30",
+      "status": "external_booking_source",
+      "source_evidence": "Public performer booking page reviewed 2026-12-30; no availability or response tested."
     },
     {
       "id": "external-rs-20261112-001",
@@ -793,8 +862,9 @@
       "format": "band",
       "source_url": "https://en.profesori.rs/kontakt",
       "summary": "Six-member Belgrade band; official booking contact and inquiry page.",
-      "reviewed_on": "2026-11-13",
-      "status": "external_booking_source"
+      "reviewed_on": "2026-12-30",
+      "status": "external_booking_source",
+      "source_evidence": "Public performer booking page reviewed 2026-12-30; no availability or response tested."
     },
     {
       "id": "external-rs-20261113-001",
@@ -804,8 +874,345 @@
       "format": "band",
       "source_url": "https://chegi-bend.rs/kontakt-bend-za-svadbe",
       "summary": "12-musician wedding and event band; full lineup only. Official public booking instructions available in Serbian.",
-      "reviewed_on": "2026-11-13",
-      "status": "external_booking_source"
+      "reviewed_on": "2026-12-30",
+      "status": "external_booking_source",
+      "source_evidence": "Public performer booking page reviewed 2026-12-30; no availability or response tested."
+    },
+    {
+      "id": "external-br-20261230-001",
+      "name": "The Flavours",
+      "location": "São Paulo, Brazil",
+      "country": "Brazil",
+      "country_code": "BR",
+      "genre": "Event / party music",
+      "format": "band",
+      "source_url": "https://www.theflavours.com.br/",
+      "summary": "Wedding, graduation and event band with public quote request.",
+      "reviewed_on": "2026-12-30",
+      "status": "external_booking_source",
+      "source_evidence": "Public performer booking page reviewed 2026-12-30; no availability or reply tested."
+    },
+    {
+      "id": "external-br-20261230-002",
+      "name": "Banda Nova Era",
+      "location": "São Paulo, Brazil",
+      "country": "Brazil",
+      "country_code": "BR",
+      "genre": "Event / party music",
+      "format": "band",
+      "source_url": "https://bandanovaera.com.br/",
+      "summary": "Corporate and private event performances; official inquiry form.",
+      "reviewed_on": "2026-12-30",
+      "status": "external_booking_source",
+      "source_evidence": "Public performer booking page reviewed 2026-12-30; no availability or reply tested."
+    },
+    {
+      "id": "external-br-20261230-003",
+      "name": "Black SP",
+      "location": "São Paulo, Brazil",
+      "country": "Brazil",
+      "country_code": "BR",
+      "genre": "Black music / soul / funk",
+      "format": "band",
+      "source_url": "https://bandablacksp.com.br/",
+      "summary": "Show inquiry route with lineup tailored to the event.",
+      "reviewed_on": "2026-12-30",
+      "status": "external_booking_source",
+      "source_evidence": "Public performer booking page reviewed 2026-12-30; no availability or reply tested."
+    },
+    {
+      "id": "external-br-20261230-004",
+      "name": "Banda Marquee",
+      "location": "São Paulo, Brazil",
+      "country": "Brazil",
+      "country_code": "BR",
+      "genre": "Rock covers",
+      "format": "band",
+      "source_url": "https://www.bandamarquee.com.br/",
+      "summary": "Rock cover band offering pub, festival, corporate and wedding performances.",
+      "reviewed_on": "2026-12-30",
+      "status": "external_booking_source",
+      "source_evidence": "Public performer booking page reviewed 2026-12-30; no availability or reply tested."
+    },
+    {
+      "id": "external-de-20261230-005",
+      "name": "Stadtstreicher",
+      "location": "Berlin, Germany",
+      "country": "Germany",
+      "country_code": "DE",
+      "genre": "Original German rock",
+      "format": "band",
+      "source_url": "https://stadtstreicher-band.de/",
+      "summary": "Five-piece act booking clubs, festivals and open-air events.",
+      "reviewed_on": "2026-12-30",
+      "status": "external_booking_source",
+      "source_evidence": "Public performer booking page reviewed 2026-12-30; no availability or reply tested."
+    },
+    {
+      "id": "external-de-20261230-006",
+      "name": "The Swingin' Pops",
+      "location": "Berlin, Germany",
+      "country": "Germany",
+      "country_code": "DE",
+      "genre": "Swing / jazz / vintage pop",
+      "format": "band",
+      "source_url": "https://www.swinginpops.com/english-page",
+      "summary": "Swing and jazz covers with a direct inquiry route for events.",
+      "reviewed_on": "2026-12-30",
+      "status": "external_booking_source",
+      "source_evidence": "Public performer booking page reviewed 2026-12-30; no availability or reply tested."
+    },
+    {
+      "id": "external-sg-20261230-007",
+      "name": "AnchorBlanc",
+      "location": "Singapore",
+      "country": "Singapore",
+      "country_code": "SG",
+      "genre": "Acoustic / bilingual pop",
+      "format": "duo",
+      "source_url": "https://www.anchorblanclivemusic.com/",
+      "summary": "Vocal, guitar and beatboxing duo for weddings and events.",
+      "reviewed_on": "2026-12-30",
+      "status": "external_booking_source",
+      "source_evidence": "Public performer booking page reviewed 2026-12-30; no availability or reply tested."
+    },
+    {
+      "id": "external-sg-20261230-008",
+      "name": "VETTA Quartet",
+      "location": "Singapore",
+      "country": "Singapore",
+      "country_code": "SG",
+      "genre": "Strings / event music",
+      "format": "ensemble",
+      "source_url": "https://vettaquartet.com/contact-us/",
+      "summary": "Event entertainment inquiries for weddings and corporate events.",
+      "reviewed_on": "2026-12-30",
+      "status": "external_booking_source",
+      "source_evidence": "Public performer booking page reviewed 2026-12-30; no availability or reply tested."
+    },
+    {
+      "id": "external-sg-20261230-009",
+      "name": "Roseville",
+      "location": "Singapore",
+      "country": "Singapore",
+      "country_code": "SG",
+      "genre": "Soul / jazz / pop / alternative",
+      "format": "flexible",
+      "source_url": "https://www.rosevillemusic.com/",
+      "summary": "Local live band offering multiple event formats and a date inquiry.",
+      "reviewed_on": "2026-12-30",
+      "status": "external_booking_source",
+      "source_evidence": "Public performer booking page reviewed 2026-12-30; no availability or reply tested."
+    },
+    {
+      "id": "external-nz-20261230-010",
+      "name": "The Kens",
+      "location": "Auckland, New Zealand",
+      "country": "New Zealand",
+      "country_code": "NZ",
+      "genre": "Cover / party music",
+      "format": "flexible",
+      "source_url": "https://www.thekens.nz/",
+      "summary": "Acoustic duo through full-band options for private and corporate events.",
+      "reviewed_on": "2026-12-30",
+      "status": "external_booking_source",
+      "source_evidence": "Public performer booking page reviewed 2026-12-30; no availability or reply tested."
+    },
+    {
+      "id": "external-nz-20261230-011",
+      "name": "James Van Music",
+      "location": "Auckland, New Zealand",
+      "country": "New Zealand",
+      "country_code": "NZ",
+      "genre": "Acoustic / event music",
+      "format": "flexible",
+      "source_url": "https://jamesvanmusic.co.nz/",
+      "summary": "Solo, duo and live band booking options; public quote inquiry.",
+      "reviewed_on": "2026-12-30",
+      "status": "external_booking_source",
+      "source_evidence": "Public performer booking page reviewed 2026-12-30; no availability or reply tested."
+    },
+    {
+      "id": "external-nz-20261230-012",
+      "name": "Nate & Thea",
+      "location": "Auckland, New Zealand",
+      "country": "New Zealand",
+      "country_code": "NZ",
+      "genre": "Acoustic / modern covers",
+      "format": "duo",
+      "source_url": "https://www.nateandthea.com/",
+      "summary": "Acoustic vocal and guitar duo for weddings and events.",
+      "reviewed_on": "2026-12-30",
+      "status": "external_booking_source",
+      "source_evidence": "Public performer booking page reviewed 2026-12-30; no availability or reply tested."
+    },
+    {
+      "id": "external-za-20261230-013",
+      "name": "Llevado",
+      "location": "Cape Town, South Africa",
+      "country": "South Africa",
+      "country_code": "ZA",
+      "genre": "Commercial rock",
+      "format": "band",
+      "source_url": "https://llevado.co.za/",
+      "summary": "Five-piece rock band available for festival, corporate and private event inquiries.",
+      "reviewed_on": "2026-12-30",
+      "status": "external_booking_source",
+      "source_evidence": "Public performer booking page reviewed 2026-12-30; no availability or reply tested."
+    },
+    {
+      "id": "external-za-20261230-014",
+      "name": "Georgetown",
+      "location": "South Africa — nationwide",
+      "country": "South Africa",
+      "country_code": "ZA",
+      "genre": "Acoustic / alternative folk",
+      "format": "flexible",
+      "source_url": "https://georgetown.co.za/bookings",
+      "summary": "Four- to seven-piece live band options with an official booking route.",
+      "reviewed_on": "2026-12-30",
+      "status": "external_booking_source",
+      "source_evidence": "Public performer booking page reviewed 2026-12-30; no availability or reply tested."
+    },
+    {
+      "id": "external-za-20261230-015",
+      "name": "Third Time Lucky",
+      "location": "Cape Town, South Africa",
+      "country": "South Africa",
+      "country_code": "ZA",
+      "genre": "Pop / rock / dance / party",
+      "format": "band",
+      "source_url": "https://thirdtimeluckyband.co.za/",
+      "summary": "Live party band for weddings, corporate events and festivals.",
+      "reviewed_on": "2026-12-30",
+      "status": "external_booking_source",
+      "source_evidence": "Public performer booking page reviewed 2026-12-30; no availability or reply tested."
+    },
+    {
+      "id": "external-za-20261230-016",
+      "name": "Hanepoot Brass Band",
+      "location": "Cape Town, South Africa",
+      "country": "South Africa",
+      "country_code": "ZA",
+      "genre": "Acoustic heritage jazz",
+      "format": "ensemble",
+      "source_url": "https://hanepoot.co.za/contact/",
+      "summary": "Concert and festival inquiries via the band's own public contact page.",
+      "reviewed_on": "2026-12-30",
+      "status": "external_booking_source",
+      "source_evidence": "Public performer booking page reviewed 2026-12-30; no availability or reply tested."
+    },
+    {
+      "id": "external-za-20261230-017",
+      "name": "Louise Day",
+      "location": "Cape Town, South Africa",
+      "country": "South Africa",
+      "country_code": "ZA",
+      "genre": "Singer-songwriter / jazz / party",
+      "format": "flexible",
+      "source_url": "https://louisedayband.com/",
+      "summary": "Solo, duo, trio or full band offerings with public booking contact.",
+      "reviewed_on": "2026-12-30",
+      "status": "external_booking_source",
+      "source_evidence": "Public performer booking page reviewed 2026-12-30; no availability or reply tested."
+    },
+    {
+      "id": "external-ae-20261230-018",
+      "name": "JEET Band",
+      "location": "Dubai, United Arab Emirates",
+      "country": "United Arab Emirates",
+      "country_code": "AE",
+      "genre": "Bollywood / Sufi",
+      "format": "band",
+      "source_url": "https://jeetband.com/",
+      "summary": "Live band for weddings and private events.",
+      "reviewed_on": "2026-12-30",
+      "status": "external_booking_source",
+      "source_evidence": "Public performer booking page reviewed 2026-12-30; no availability or reply tested."
+    },
+    {
+      "id": "external-ae-20261230-019",
+      "name": "Acoustica Dubai",
+      "location": "Dubai, United Arab Emirates",
+      "country": "United Arab Emirates",
+      "country_code": "AE",
+      "genre": "Live event music",
+      "format": "band",
+      "source_url": "https://acousticadubai.live/",
+      "summary": "Official inquiry for live music at weddings, venues and corporate events.",
+      "reviewed_on": "2026-12-30",
+      "status": "external_booking_source",
+      "source_evidence": "Public performer booking page reviewed 2026-12-30; no availability or reply tested."
+    },
+    {
+      "id": "external-jp-20261230-020",
+      "name": "kyoma / 響馬",
+      "location": "Tokyo, Japan",
+      "country": "Japan",
+      "country_code": "JP",
+      "genre": "Singer-songwriter / acoustic",
+      "format": "solo",
+      "source_url": "https://kyoma-guitar.com/en/",
+      "summary": "Tokyo artist's English site provides a route for performance requests.",
+      "reviewed_on": "2026-12-30",
+      "status": "external_booking_source",
+      "source_evidence": "Public performer booking page reviewed 2026-12-30; no availability or reply tested."
+    },
+    {
+      "id": "external-in-20261230-021",
+      "name": "Music UnLtd.",
+      "location": "Mumbai, India",
+      "country": "India",
+      "country_code": "IN",
+      "genre": "Original indie rock / pop",
+      "format": "band",
+      "source_url": "https://musicunltd.com/",
+      "summary": "Official band contact for concerts, corporate events and private shows.",
+      "reviewed_on": "2026-12-30",
+      "status": "external_booking_source",
+      "source_evidence": "Public performer booking page reviewed 2026-12-30; no availability or reply tested."
+    },
+    {
+      "id": "external-in-20261230-022",
+      "name": "Manu & Chow",
+      "location": "Mumbai, India",
+      "country": "India",
+      "country_code": "IN",
+      "genre": "Indie rock / alternative",
+      "format": "band",
+      "source_url": "https://www.manuandchow.in/",
+      "summary": "Independent act with a public booking inquiry.",
+      "reviewed_on": "2026-12-30",
+      "status": "external_booking_source",
+      "source_evidence": "Public performer booking page reviewed 2026-12-30; no availability or reply tested."
+    },
+    {
+      "id": "external-mx-20261230-023",
+      "name": "VERSALLES",
+      "location": "Mexico City, Mexico",
+      "country": "Mexico",
+      "country_code": "MX",
+      "genre": "Rock covers / originals",
+      "format": "band",
+      "source_url": "https://www.versalles.band/contrataciones",
+      "summary": "Six-piece band for bars, private parties and events.",
+      "reviewed_on": "2026-12-30",
+      "status": "external_booking_source",
+      "source_evidence": "Public performer booking page reviewed 2026-12-30; no availability or reply tested."
+    },
+    {
+      "id": "external-mx-20261230-024",
+      "name": "Krayon Rock Band",
+      "location": "Mexico City, Mexico",
+      "country": "Mexico",
+      "country_code": "MX",
+      "genre": "Rock / event music",
+      "format": "band",
+      "source_url": "https://krayon.com.mx/",
+      "summary": "Rock band with public event inquiries and event-type selection.",
+      "reviewed_on": "2026-12-30",
+      "status": "external_booking_source",
+      "source_evidence": "Public performer booking page reviewed 2026-12-30; no availability or reply tested."
     }
   ]
 }
